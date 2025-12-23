@@ -1,1 +1,0 @@
-# IndiaAI-Intelligent-Document-Processing-Challenge
